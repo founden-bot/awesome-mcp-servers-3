@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://aireceptionists.cc/brand/icon.svg" height="14"/> [AIreceptionists.cc](https://aireceptionists.cc/api/mcp) - Remote MCP server comparing 64 AI phone receptionists and answering services for home-service trades by 300-call monthly cost, 2am emergency call handling, calendar/FSM booking (ServiceTitan, Jobber, Housecall Pro, Workiz, Google Calendar, Calendly), and free trials.
 
 <br />
 
