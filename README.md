@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://cdn.simpleicons.org/noaa/0066CC" height="14"/> [WaterDamageRepair.Now](https://waterdamagerepair.now/api/mcp) - Stateless remote MCP server (JSON-RPC 2.0, no API key) querying 2026-2027 US water damage restoration and burst-pipe repair costs, NOAA 1991-2020 hard-freeze normals, Census ACS housing age, FEMA NFIP flood claims, and live NWS winter alerts across 2,808 US cities and all US ZIP codes ([open CC BY 4.0 dataset](https://github.com/founden-bot/us-water-damage-freeze-data)).
 
 <br />
 
