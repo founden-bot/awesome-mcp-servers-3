@@ -194,7 +194,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://m2tg1pnwn0.ufs.sh/f/GMqNN8nd9I8l9tUbmif1CnFX8Baqr7mHeicYu0AULDyNVWJE" height="14"/> [ntfy](https://github.com/gitmotion/ntfy-me-mcp) - An ntfy MCP server for sending/fetching ntfy notifications to your self-hosted ntfy.sh server from AI Agents 📤 (supports secure token auth & more - use with npx or docker!)
 
 <br />
-- <img src="https://internationalcall.co/brand/icon-512.png" height="14"/> [InternationalCall.co](https://github.com/founden-bot/internationalcall-mcp) - Remote MCP server (no auth) for international dialing rules (241 destinations), 1,734 verified overseas bank and government phone numbers across 113 countries, and live browser call pricing.
+- <img src="https://internationalcall.co/brand/icon-512.png" height="14"/> [InternationalCall.co Dialing](https://github.com/founden-bot/internationalcall-mcp)<sup><sup>⭐</sup></sup> - Free, zero-auth hosted Streamable HTTP MCP server (`https://internationalcall.co/api/mcp`) for international dialing instructions across 167 countries, live landline/mobile per-minute rates, US/UK/AU/MX/CO toll-free overseas reachability checks, and verified overseas customer-service numbers for 2,600+ banks, airlines, travel insurers, tax offices, and embassies across 170 countries.
 
 ## 📈 <a name="monitoring"></a>Monitoring
 
