@@ -360,6 +360,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
 
 <br />
+- <img src="https://salesjobs.now/brand/icon.svg" height="14"/> [SalesJobs.Now](https://salesjobs.now/api/mcp) - Public read-only Streamable HTTP MCP server for live sales jobs across 5,200+ employers, posted US base and OTE compensation bands, remote hourly AI-training projects for salespeople, and a SaaS OTE and accelerator calculator.
+
 
 ## 🤝 <a name="ai-services"></a>AI Services
 
