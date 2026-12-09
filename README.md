@@ -484,6 +484,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > E-Commerce platforms.
 
+- <img src="https://bestprintondemand.co/apple-icon" height="14" alt="BestPrintOnDemand Logo" /> [BestPrintOnDemand](https://github.com/founden-bot/bestprintondemand-mcp) - Keyless remote Streamable HTTP MCP server (`https://bestprintondemand.co/mcp`, Official MCP Registry `v1.3.0`) exposing live 2027 print-on-demand supplier base prices, shipping rates, 5-region (US/UK/EU/CA/AU) SKU margin comparisons, and Etsy/Shopify/TikTok Shop profit math across 156 matched blanks.
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
 
