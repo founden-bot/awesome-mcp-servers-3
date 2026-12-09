@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://menocost.com/favicon.ico" height="14"/> [MenoCost](https://menocost.com/api/mcp) - Remote Streamable HTTP MCP server (9 read-only tools, no auth) querying verified US menopause telehealth clinic prices, pharmacy cash floors, FDA boxed warning & drug action logs, CMS NADAC/Part D data, and 2027 HRT cost matching ([llms-full.txt](https://menocost.com/llms-full.txt), [open dataset](https://github.com/founden-bot/us-menopause-treatment-prices))
 
 <br />
 
