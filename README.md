@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://hairlosscompare.com/favicon.ico" height="14"/> [HairLossCompare](https://github.com/founden-bot/hairlosscompare-mcp) - Remote Streamable HTTP MCP server (no auth, 11 read-only tools) for verified 2027 US & UK self-pay hair-loss telehealth clinic prices, 12-month refill costs, FDA 510(k) laser caps, and blood test panels (`https://hairlosscompare.com/api/mcp`)
 
 <br />
 
