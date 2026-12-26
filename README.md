@@ -358,6 +358,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
+- <img src="https://ivfcost.co/brand/icon.svg" height="14"/> [IVFcost.co](https://ivfcost.co/mcp-server) - Read-only remote MCP server (30 tools, no auth) for US fertility clinic self-pay IVF prices, CDC ART live-birth rates, 2027 state mandates, HSA/FSA limits, 141 employer benefits, and 13 fertility monitor refill costs
 
 <br />
 
