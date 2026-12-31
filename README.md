@@ -327,7 +327,6 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Gaming data and Game Development tools.
 
-- [Almighty 3D](https://almighty.you/api/mcp) - Remote HTTP MCP server for generating rigged, animated 3D game characters, VRM avatars, and 3D-printable miniatures (GLB, FBX, VRM, STL).
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [Unity Engine](https://github.com/IvanMurzak/Unity-MCP)<sup><sup>1</sup></sup> - Tools for Unity Editor and for a game made with Unity
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [UnityEngine](https://github.com/CoderGamester/mcp-unity)<sup><sup>2</sup></sup> - Unity3d Game Engine integration for game development
 - <img src="https://cdn.simpleicons.org/unity/899499" height="14"/> [Unity Engine](https://github.com/codemaestroai/advanced-unity-mcp)<sup><sup>3</sup></sup> - Advanced Unity MCP from Code Maestro. Build, debug, profile, and manage assets, scenes, and scripts with natural language via MCP.
@@ -359,7 +358,6 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://probe.dev/favicon.ico" height="14"/> [Probe.dev](https://mcp.probe.dev) - Professional media analysis and validation MCP server with FFprobe, MediaInfo, and comprehensive reporting capabilities
 - <img src="https://cdn.simpleicons.org/apple/7ED957" height="14"/> [OpenNutrition](https://github.com/deadletterq/mcp-opennutrition) - Search 300,000+ foods, nutrition facts, and barcodes from the OpenNutrition database
 - <img src="https://congressmcp.lawgiver.ai/favicon.svg" height="14"/> [Congress](https://github.com/amurshak/congressMCP) - Query and reeason about legislative data from Congress.gov
-- <img src="https://menocost.com/favicon.ico" height="14"/> [MenoCost](https://menocost.com/api/mcp) - Remote Streamable HTTP MCP server (9 read-only tools, no auth) querying verified US menopause telehealth clinic prices, pharmacy cash floors, FDA boxed warning & drug action logs, CMS NADAC/Part D data, and 2027 HRT cost matching ([llms-full.txt](https://menocost.com/llms-full.txt), [open dataset](https://github.com/founden-bot/us-menopause-treatment-prices))
 
 <br />
 
@@ -512,6 +510,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ### Server Managers
 
+- [CPAPcompare US CPAP Prices & HCPCS MCP](https://github.com/founden-bot/us-cpap-prices-mcp) - Keyless read-only US cash-pay CPAP price comparison, Jan 1 DME deductible-reset calculator, FDA prescription rules, HCPCS lookup, and FAA CPAP battery runtime MCP server (`https://cpapcompare.com/api/mcp`).
 - [mcp-get](https://github.com/michaellatman/mcp-get) - CLI tool for installing and managing MCP servers. Simplifies server installation and configuration for Claude Desktop.
   - Supports NPM-based servers
   - Automatic configuration generation
