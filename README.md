@@ -406,6 +406,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://defang.io/favicon.png" height="14" /> [DefangLabs/defang](https://github.com/DefangLabs/defang) - CLI and MCP server for building and deploying Docker Compose-compatible projects to your own AWS, GCP, or DigitalOcean account.
 
 <br />
+- [Findadomain.name](https://findadomain.name/mcp) - Free keyless remote MCP server (`https://findadomain.name/api/mcp`) for live domain registry availability, 60+ TLD registration, renewal, and transfer price comparisons, and USPTO trademark checks.
 
 ## 📊 <a name="data-visualization"></a>Data Visualization
 
